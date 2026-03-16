@@ -8,7 +8,7 @@
     "build:client": "node esbuild.config.js",
     "build": "npm run build:server && npm run build:client",
     "dev": "npm run build && node dist/server.js",
-    "test": "node --test dist/tests/"
+    "test": "node --test dist/tests/*.test.js"
   },
   "dependencies": {
     "express": "^5.2.1",
