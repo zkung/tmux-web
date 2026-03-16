@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  background: #1e1e1e;
+  color: #ccc;
+  font-family: system-ui, sans-serif;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+#toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #2d2d2d;
+  border-bottom: 1px solid #404040;
+}
+
+#toolbar button {
+  padding: 4px 12px;
+  background: #404040;
+  color: #ccc;
+  border: 1px solid #555;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+#toolbar button:hover {
+  background: #505050;
+}
+
+#tab-bar {
+  display: flex;
+  background: #252525;
+  border-bottom: 1px solid #404040;
+  overflow-x: auto;
+  min-height: 32px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  color: #999;
+  cursor: pointer;
+  border-right: 1px solid #333;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.tab:hover {
+  background: #333;
+}
+
+.tab.active {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+.tab .close {
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+.tab .close:hover {
+  color: #fff;
+}
+
+#terminal-container {
+  flex: 1;
+  position: relative;
+}
+
+#terminal-container .terminal-wrapper {
+  position: absolute;
+  inset: 0;
+  display: none;
+}
+
+#terminal-container .terminal-wrapper.active {
+  display: block;
+}
