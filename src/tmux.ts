@@ -10,7 +10,8 @@ async function tmux(...args: string[]): Promise<string> {
     return stdout;
   } catch (err: any) {
     if (err.stderr?.includes('no server running') ||
-        err.stderr?.includes('no current client')) {
+        err.stderr?.includes('no current client') ||
+        err.stderr?.includes('error connecting to')) {
       return '';
     }
     throw err;
